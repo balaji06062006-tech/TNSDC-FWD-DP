@@ -1,0 +1,107 @@
+body {
+
+  margin: 0;
+
+  font-family: Arial, sans-serif;
+
+  background: #1a1035;
+
+  color: white;
+
+  text-align: center;
+
+}
+
+header {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  padding: 10px 15px;
+
+}
+
+h1 {
+
+  font-size: 20px;
+
+}
+
+.btn {
+
+  background: none;
+
+  border: none;
+
+  font-size: 20px;
+
+  color: white;
+
+  cursor: pointer;
+
+}
+
+.board {
+
+  display: flex;
+
+  justify-content: center;
+
+  margin: 20px 0;
+
+  gap: 20px;
+
+}
+
+.bolt {
+
+  width: 60px;
+
+  height: 150px;
+
+  background: silver;
+
+  border-radius: 10px;
+
+  position: relative;
+
+  display: flex;
+
+  flex-direction: column-reverse;
+
+  align-items: center;
+
+  padding-bottom: 5px;
+
+}
+
+.bolt.empty {
+
+  background: #aaa;
+
+}
+
+.nut {
+
+  width: 45px;
+
+  height: 20px;
+
+  margin: 2px 0;
+
+  border-radius: 5px;
+
+}
+
+.red { background: #ff4d4d; }
+
+.pink { background: #ff66cc; }
+
+.purple { background: #b266ff; }
+
+.blue { background: #4da6ff; }
+
+.brown { background: #a67c52; }
